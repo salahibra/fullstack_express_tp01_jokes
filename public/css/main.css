@@ -1,0 +1,90 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Monotype Corsiva', Times, serif;
+    background-color: #f4f4f4;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+header, footer {
+    background-color: #778899;
+    color: black;
+    text-align: center;
+    padding: 1em 0;
+    /* font style stasci kursiv */
+    font-style: italic;
+    flex: 1;
+    font-size: 16pt;
+    font-weight: 600;
+}
+/* make the header sticky */
+header {
+    position: sticky;
+    top: 0;
+}
+/* make the footer sticky */
+footer {
+    position: sticky;
+    bottom: 0;
+}
+header .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    width: 90%;
+}
+header .header-title {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+header .header-buttons button {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 0.5em 1em;
+    margin-left: 0.5em;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1em;
+    font-style: italic;
+    font-family: 'Monotype Corsiva', Times, serif;
+
+}
+header .header-buttons button:hover {
+    background-color: #777;
+}
+main {
+    flex: 8;
+    max-width: 800px;
+    margin: 2em auto;
+    width: 90%;
+    /* center the content vertically */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .joke-card {
+    background-color: #dcdcdc;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+    padding: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-style: italic;
+    /* semi bold */
+    font-weight: 600;
+    font-size: 13pt;
+    color: #323538;
+}
+a{
+    text-decoration: none;
+    color: black;
+}

@@ -1,0 +1,11 @@
+<% jokes = typeof jokes !=='undefined' ? jokes : 'NO JOKES FOUND' %>
+
+<% if (Array.isArray(jokes)) {
+    jokes.forEach(joke => { %>
+        <div class="joke-card">
+            <p><%= joke.joke %></p>
+        </div>
+    <% });
+} else { %>
+    <p><%= jokes %></p>
+<% } %>
